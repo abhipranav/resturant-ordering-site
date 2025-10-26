@@ -1,0 +1,177 @@
+body {
+    margin: 0 auto;
+    font-family: "Smythe", system-ui;
+    font-weight: 200;
+    font-style: normal;
+} 
+
+.app {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 0 20px;
+    position: relative;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .content {
+        max-width: 100%;
+        padding: 0 10px;
+    }
+}
+
+.invoice-heading,
+.order-items h2,
+.order-total h2,
+.info h2{
+    font-size: 28px;
+    font-weight: 400;
+}
+
+header{
+    background-image: url("img/header_plain.jpg");
+    background-repeat: no-repeat;
+    background-size: 100% auto;
+    background-position: center center; /* Optional: Adjust position */
+    padding: 30px 0px 50px 30px;
+    flex-shrink: 0;
+    width: 100%;
+}
+
+
+
+.main-heading{
+    padding-left: 20px;
+    color: #FFF;
+    font-family: Smythe;
+    font-size: 39px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 24px;
+}
+
+#smaller-heading{
+    font-size: 22.422px;
+    line-height: 13.798px; /* 61.538% */
+
+}
+
+.item {
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    justify-content: left;
+    gap: 20px;
+    border-bottom: 1px solid #D2D2D2;
+}
+svg {
+    margin-left: auto;
+}
+
+.invoice{
+    text-align: center;
+    display: none;
+}
+
+.invoice-details{
+    text-align: left;
+
+}
+.order-items{
+    border-bottom: 2px solid #393333;
+    display: flex;
+    flex-direction: column;
+    
+}
+
+.main-items{
+    display: flex;
+    flex-direction: row;
+    justify-content: left;
+    align-items: center;
+}
+
+.main-items * {
+    margin: 10px;
+    
+}
+.remove-btn{
+    margin-right: auto;
+    color: #BBB;
+    font-family: Verdana;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 400;
+}
+
+
+
+.order-total {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: row;
+}
+
+.total-price {
+    margin-left: auto;
+}
+
+
+#complete-order,
+.pay-btn,
+#start-new-order{
+    width: 100%;
+    margin: 30px auto;
+    padding: 20px ;
+    border: none;
+    border-radius: 3px;
+    background: #16DB99;
+    color: var(--white, #FFF);
+    font-family: Verdana;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 700;
+}
+.remove-btn:hover,
+#complete-order:hover,
+svg:hover,
+.pay-btn:hover,
+#start-new-order:hover {
+    cursor: pointer;
+}
+.modal {
+    position: fixed; /* Changed from absolute: Fixes to viewport */
+    top: 50%;
+    left: 50%;
+    width: 30%;
+    transform: translate(-50%, -50%); /* Centers on screen */
+    z-index: 1000;
+    font-family: Verdana;
+    border-radius: 4px;
+    box-shadow: 4px 4px 100px #757575; /* Adds a soft shadow */
+    padding: 20px;
+    background: #FFF; 
+    
+}
+
+#card-details{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#card-details input{
+    padding: 20px;
+    font-size: 20px;
+}
+#card-details h2{
+    text-align: center;
+}
+
+.thanks-box{
+    background-color: #ECFDF5;
+    text-align: center;
+    color: #065F46;
+    padding: 20px;
+    margin: 40px auto 100px;
+}
